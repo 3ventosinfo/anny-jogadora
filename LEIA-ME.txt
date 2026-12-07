@@ -1,0 +1,8 @@
+SITE ANNY CAROLINY — COMO USAR
+
+1. Extraia o arquivo ZIP.
+2. Abra a pasta anny_site.
+3. Clique duas vezes em index.html para visualizar o site no navegador.
+4. Para publicar, envie a pasta completa (index.html + assets) para sua hospedagem.
+
+Observação: o botão "Enviar mensagem" abre o programa de e-mail padrão, sem destinatário definido, pois nenhum e-mail de contato foi fornecido.
